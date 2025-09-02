@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body {
+      font-family: "Outfit", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: <weight>;
+      font-style: normal;
+      background-color: hsl(0, 0%, 8%);
+      margin: 0;
+    }
+    
+    .container{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+    }
+    .card{
+      background-color: hsl(0, 0%, 12%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+      align-items: center;
+      border-radius: 15px;
+    }
+    .card img{
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      padding: 30px;
+    }
+    .card h1{
+      color: white;
+      font-weight: 700;
+      margin-top: -10px;
+      font-size: 20px;
+    }
+    .card span{
+      color: hsl(75, 94%, 57%);
+      font-weight: 600;
+      font-size: 12px;
+      margin-top: -5px;
+    }
+    .card p{
+      color: white;
+      font-size: 12px;
+      font-weight: 400;
+      margin-top: 20px;
+    }
+    .social-networks{
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-direction: column;
+      padding: 40px;
+      margin-top: -30px;
+    }
+    .social-networks div{
+      color: white;
+      font-size: 12px;
+      background-color: hsl(0, 0%, 20%);
+      border-radius: 5px;
+      width: 230px;
+      height: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: all 0.1s ease-in;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .social-networks div:hover{
+      background-color: hsl(75, 94%, 57%);
+      color: hsl(0, 0%, 12%);
+    }
+
+    .attribution { font-size: 11px; text-align: center; margin-top: 3%; color: white; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <img src="assets/images/avatar-jessica.jpeg" alt="">
+      <h1>Jessica Randall</h1>
+      <span>London, United Kingdom</span>
+      <p>"Front-end developer and avid reader."</p>
+      <div class="social-networks">
+        <div class="networks">
+          <div>Github</div>
+        </div>
+        <div class="networks">
+          <div>Frontend Mentor</div>
+        </div>
+        <div class="networks">
+          <div>Linkedin</div>
+        </div>
+        <div class="networks">
+          <div>Twitter</div>
+        </div>
+        <div class="networks">
+          <div>Instagram</div>
+      </div>
+    </div>
+  </div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="github.com/Willians45">Willians Alcalá</a>.
+  </div>
+</body>
+</html>
